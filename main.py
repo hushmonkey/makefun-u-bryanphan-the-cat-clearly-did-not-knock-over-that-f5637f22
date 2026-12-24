@@ -90,6 +90,8 @@ def line(b, x0, y0, x1, y1, c, thick=1):
 
 
 # ---- Draw scene ----
+# Layer order: floor first, then spill, then mug (tipped), then cat on top.
+# The cat's wide whites and tiny pupils sell the "innocent" expression.
 rect(buf, 0, 690, W, H, C['floor'])                      # floor
 
 # Coffee spill puddle beside the mug
